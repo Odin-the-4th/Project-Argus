@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+argusenv/
+
+# Generated Reports
+reports/
+
+backups/
+
+# OS Files
+.DS_Store
+Thumbs.db
