@@ -10,6 +10,44 @@ This project was created as a hands-on learning platform to develop SOC analyst,
 
 ---
 
+## Screenshots
+
+### Linux Authentication Monitoring
+
+ARGUS analyzes Linux authentication logs to identify failed login attempts, successful logins, targeted accounts, suspicious activity, risk scores, and severity levels. The report highlights potential brute-force attacks and provides investigation context for security analysts.
+
+
+<img width="484" height="1006" alt="image" src="https://github.com/user-attachments/assets/d2b3f4d7-7729-4e9f-ae1d-7d321182097a" />
+
+---
+
+### Windows Security Event Monitoring
+
+ARGUS analyzes Windows security events, including failed logons (Event ID 4625), successful logons (Event ID 4624), and discovery commands commonly used by attackers. Detections are mapped to the MITRE ATT&CK framework and assigned a risk score and severity level.
+
+<img width="406" height="277" alt="image" src="https://github.com/user-attachments/assets/2e60ea2e-ddb5-42e2-9c1d-467c4859f68e" />
+
+## Project Structure
+
+```text
+Project-Argus/
+├── argus.py
+├── argus_windows_v1.py
+├── docs/
+├── logs/
+├── reports/
+└── devices.txt
+```
+
+### Key Components
+
+* **argus.py** – Linux authentication monitoring and investigation engine
+* **argus_windows_v1.py** – Windows security event monitoring and detection engine
+* **docs/** – Project documentation, milestones, and future detection ideas
+* **logs/** – Sample Linux and Windows log files used for testing
+* **reports/** – Generated investigation reports
+* **devices.txt** – Device inventory used for known device identification
+
 ## Current Features
 
 ### Linux Monitoring
